@@ -13,3 +13,5 @@ Welcome to the lab03-test wiki!
 
 
 [[Отзывы]]
+
+[[Вопросы по игре]]
