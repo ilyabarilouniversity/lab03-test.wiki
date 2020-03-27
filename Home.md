@@ -6,3 +6,5 @@ Welcome to the lab03-test wiki!
 
 
 [123](Как-играть)
+
+[[Правила игры]]
